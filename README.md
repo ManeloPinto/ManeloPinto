@@ -16,10 +16,10 @@
 
 | Projeto | O que é | Estado |
 | --- | --- | --- |
+| **CGB-ERP** | Sistema de gestão da CG Business, Lda: ponto de venda com IVA, stock por loja com IMEI, caixa, reparações, despesas, salários e relatórios. Como programador da empresa, dou continuidade ao desenvolvimento e à manutenção. | 🟢 Em uso na CG Business |
+| **CGB-Site** | Site da CG Business ligado ao ERP: catálogo, cotação automática e acompanhamento de reparações. Feito por mim, da API à interface, sem expor custos nem stock. | 🟢 Ligado ao ERP |
 | **Clínica Rafah** | Sistema de facturação e gestão de stocks da Clínica Rafah Centro Médico, em Maputo, feito com a equipa de programadores da Universidade Nachingwea. | 🟢 Em produção desde dez. 2024 |
 | **Konectara** | Plataforma de integração económica para Maputo e Matola: perfis de profissionais e negócios, pesquisa por perto, mensagens e avaliações. API com 147 endpoints, 36 ecrãs e 46 testes. | 🟡 Fase 8 de 11 |
-| **CGB-ERP** | Sistema de gestão empresarial. | Detalhes em breve |
-| **CGB-Site** | Site institucional. | Detalhes em breve |
 | **Ginásio** | Sistema de gestão e site de um ginásio. | Detalhes em breve |
 
 As capturas e os vídeos de cada projeto vão estar no [portfólio](https://manelopinto.github.io).
@@ -27,11 +27,11 @@ As capturas e os vídeos de cada projeto vão estar no [portfólio](https://mane
 ### `In [5]: stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,java,mysql,git,github&perline=8" alt="HTML5, CSS3, JavaScript, PHP, Java, MySQL, Git e GitHub">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,tailwind,mongodb,js,html,css,php,java,mysql,git&perline=12" alt="Python, FastAPI, React, Tailwind CSS, MongoDB, JavaScript, HTML5, CSS3, PHP, Java, MySQL e Git">
 </p>
 
 ---
 
-<sub><b>In English:</b> full-stack developer, front-end developer, designer and data analyst from Maputo, Mozambique. 4th-year Computer Science, Economics and Management student; my invoicing and stock system is in production at a medical clinic. Open to freelance work and full-time roles.</sub>
+<sub><b>In English:</b> full-stack developer, front-end developer, designer and data analyst from Maputo, Mozambique. Developer at CG Business, where I carry on the company ERP and built its website; 4th-year Computer Science, Economics and Management student; my invoicing and stock system is in production at a medical clinic. Open to freelance work and full-time roles.</sub>
 
 <sub>Os painéis são gerados por <code>scripts/painel.py</code>; as contribuições atualizam-se todos os dias pelo GitHub Actions.</sub>

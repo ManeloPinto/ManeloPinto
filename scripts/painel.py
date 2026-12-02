@@ -88,8 +88,8 @@ def perfil():
                     f'<animate attributeName="cy" to="{ty:.1f}" begin="{b:.2f}s" dur="1.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".6 0 .2 1"/></circle>')
     info = [('nome', "'Manelo Pinto'", 'txt'), ('funções', "['full-stack', 'front-end',", 'txt'), ('', " 'design', 'dados']", 'txt'),
             ('local', "'Maputo, Moçambique'", 'txt'), ('curso', "'Informática, Economia", 'txt'), ('', " e Gestão · 4.º ano'", 'txt'),
-            ('stack', "['HTML5', 'CSS3', 'JS',", 'txt'), ('', " 'PHP', 'Java', 'SQL']", 'txt'),
-            ('produção', "'Clínica Rafah'", 'txt'), ('', "# facturação e stocks", 'ap'),
+            ('stack', "['Python', 'React',", 'txt'), ('', " 'MongoDB', 'PHP', 'SQL']", 'txt'),
+            ('trabalho', "'CG Business'", 'txt'), ('', "# programador · ERP e site", 'ap'),
             ('estado', "'disponível'", 'ok'), ('', "# freelance e emprego", 'ap')]
     ix, iy = 498, 112
     linhas = [f'<text x="{ix}" y="{iy-22}" font-size="13" class="f ent" style="animation-delay:1.5s">{{</text>']

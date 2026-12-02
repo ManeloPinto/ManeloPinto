@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://manelopinto.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-manelopinto.github.io-ff6a3d?style=for-the-badge" alt="Portfólio"></a>
-  <a href="https://manelopinto.github.io/Manelo-Pinto-CV.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-171614?style=for-the-badge" alt="Currículo em PDF"></a>
+  <a href="https://github.com/ManeloPinto/ManeloPinto/raw/main/Manelo-Pinto-CV.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-171614?style=for-the-badge" alt="Currículo em PDF"></a>
   <a href="https://wa.me/258878133975"><img src="https://img.shields.io/badge/WhatsApp-+258%2087%20813%203975-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 

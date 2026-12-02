@@ -20,7 +20,7 @@
 | **CGB-Site** | Site da CG Business ligado ao ERP: catálogo, cotação automática e acompanhamento de reparações. Feito por mim, da API à interface, sem expor custos nem stock. | 🟢 Ligado ao ERP |
 | **Clínica Rafah** | Sistema de facturação e gestão de stocks da Clínica Rafah Centro Médico, em Maputo, feito com a equipa de programadores da Universidade Nachingwea. | 🟢 Em produção desde dez. 2024 |
 | **Konectara** | Plataforma de integração económica para Maputo e Matola: perfis de profissionais e negócios, pesquisa por perto, mensagens e avaliações. API com 147 endpoints, 36 ecrãs e 46 testes. | 🟡 Fase 8 de 11 |
-| **Ginásio** | Sistema de gestão e site de um ginásio. | Detalhes em breve |
+| **Ginásio** | Sistema de gestão para ginásios: membros, planos, pagamentos em numerário, M-Pesa e e-Mola, recibos em PDF, fecho de caixa, lembretes por SMS, WhatsApp e email, e análises. Corre no computador do próprio ginásio. API com 89 endpoints, 13 ecrãs e mais de 280 testes. | 🟡 Pronto para piloto |
 
 As capturas e os vídeos de cada projeto vão estar no [portfólio](https://manelopinto.github.io).
 

@@ -17,6 +17,7 @@
 | Projeto | O que é | Estado |
 | --- | --- | --- |
 | **Clínica Rafah** | Sistema de facturação e gestão de stocks da Clínica Rafah Centro Médico, em Maputo, feito com a equipa de programadores da Universidade Nachingwea. | 🟢 Em produção desde dez. 2024 |
+| **Konectara** | Plataforma de integração económica para Maputo e Matola: perfis de profissionais e negócios, pesquisa por perto, mensagens e avaliações. API com 147 endpoints, 36 ecrãs e 46 testes. | 🟡 Fase 8 de 11 |
 | **CGB-ERP** | Sistema de gestão empresarial. | Detalhes em breve |
 | **CGB-Site** | Site institucional. | Detalhes em breve |
 | **Ginásio** | Sistema de gestão e site de um ginásio. | Detalhes em breve |
